@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Billflow Pro | Enterprise Financial OS</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/blood.min.css" id="theme">
+
+    <!-- Tailwind for rapid UI mockup styling inside slides -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@300;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        .reveal {
+            font-family: 'Inter', sans-serif;
+            background-color: #0B0E14;
+        }
+        .reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+            font-family: 'Outfit', sans-serif;
+            text-transform: none;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        .accent {
+            color: #8B5CF6; /* Violet accent */
+        }
+        .emerald {
+            color: #10B981; /* Success accent */
+        }
+        .mockup-container {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            text-align: left;
+            font-size: 0.6em;
+            margin-top: 30px;
+        }
+        /* Custom slide background */
+        .reveal .slide-background {
+            background-image: radial-gradient(ellipse at 50% 0%, rgba(99,102,241,0.08) 0%, #0B0E14 60%);
+        }
+        .metric-card {
+            background: rgba(139, 92, 246, 0.05);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .metric-value {
+            font-size: 2em;
+            font-weight: 700;
+            color: #F8FAFC;
+        }
+        .metric-label {
+            font-size: 0.8em;
+            color: #94A3B8;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .comparison-table th {
+            color: #94A3B8;
+            font-size: 0.7em;
+            text-transform: uppercase;
+        }
+        .comparison-table td {
+            font-size: 0.8em;
+            border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+        }
+        .highlight-col {
+            background: rgba(139, 92, 246, 0.1);
+            border-left: 1px solid #8B5CF6;
+            border-right: 1px solid #8B5CF6;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Slide 1: Cover -->
+            <section data-auto-animate>
+                <div style="display: flex; align-items: center; justify-content: center; gap: 15px; margin-bottom: 20px;">
+                    <div style="width: 48px; height: 48px; border-radius: 12px; background: linear-gradient(135deg, #6366f1, #8b5cf6); box-shadow: 0 0 30px rgba(99,102,241,0.4);"></div>
+                    <h3 style="margin: 0; color: #fff;">INVOIQ</h3>
+                </div>
+                <h1 style="font-size: 2.8em; line-height: 1.1;">The Financial OS <br/>for <span class="accent">Modern SMBs</span></h1>
+                <p style="color: #94A3B8; font-size: 1.2em; margin-top: 30px;">Stop renting generic cloud software.<br/>Own a high-performance, locally-encrypted financial engine.</p>
+                <p style="font-size: 0.6em; color: #475569; margin-top: 50px;">Use Arrows to Navigate</p>
+            </section>
+
+            <!-- Slide 2: The Problem -->
+            <section data-auto-animate>
+                <h2 style="font-size: 1.8em; text-align: left;">The <span class="accent">SaaS Crisis</span> for SMBs</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; text-align: left;">
+                    <div>
+                        <h4 style="color: #F87171; font-size: 1.1em;">1. The Subscription Drain</h4>
+                        <p style="font-size: 0.7em; color: #94A3B8;">Businesses are forced to pay ₹10k-20k annually, forever, just to retain access to their own financial history. When you stop paying, you lose your data.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: #F87171; font-size: 1.1em;">2. Data Sovereignty Failure</h4>
+                        <p style="font-size: 0.7em; color: #94A3B8;">Your most sensitive data—margins, clients, cashflow—is sitting on third-party servers, vulnerable to breaches, AI scraping, and outages.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: #F87171; font-size: 1.1em;">3. Slow Web Experiences</h4>
+                        <p style="font-size: 0.7em; color: #94A3B8;">Web browsers were not built for heavy data grids. Accountants spend countless hours staring at loading spinners.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: #F87171; font-size: 1.1em;">4. Weak Audit Trails</h4>
+                        <p style="font-size: 0.7em; color: #94A3B8;">Most SMB software obscures how calculations are made, leading to GST mismatches and untraceable phantom numbers.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 3: The Solution (InvoIQ Paradigm) -->
+            <section data-auto-animate>
+                <h2 style="font-size: 1.8em;">The <span class="emerald">InvoIQ</span> Paradigm</h2>
+                <p style="font-size: 0.9em; color: #94A3B8; max-width: 800px; margin: 0 auto 40px;">A paradigm shift from rented web apps to an owned, high-performance desktop native application.</p>
+                
+                <div class="mockup-container" style="display: flex; gap: 20px; align-items: stretch;">
+                    <div style="flex: 1; border-right: 1px solid rgba(255,255,255,0.1); padding-right: 20px;">
+                        <h4 style="color: #fff; font-size: 1.3em;">Rust + Tauri Native</h4>
+                        <p style="color: #94A3B8; margin-top: 10px;">Sub-millisecond query execution. No spinners. Deep OS integration that web apps cannot match.</p>
+                    </div>
+                    <div style="flex: 1; border-right: 1px solid rgba(255,255,255,0.1); padding-right: 20px;">
+                        <h4 style="color: #fff; font-size: 1.3em;">Local-First Security</h4>
+                        <p style="color: #94A3B8; margin-top: 10px;">SQLite database encrypted at rest with AES-256. Zero cloud exposure. True offline capability.</p>
+                    </div>
+                    <div style="flex: 1;">
+                        <h4 style="color: #fff; font-size: 1.3em;">Zero Float Errors</h4>
+                        <p style="color: #94A3B8; margin-top: 10px;">All monetary values tracked strictly in `paise` (integers) to prevent rounding disasters.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 4: FDEE Kernel Deep Dive -->
+            <section data-auto-animate>
+                <h2 style="font-size: 1.8em; text-align: left;">The <span class="accent">FDEE</span> Kernel</h2>
+                <p style="text-align: left; font-size: 0.8em; color: #94A3B8;">Financial Double-Entry Engine. This is not a "to-do list" for invoices. It is a rigorous, event-sourced general ledger.</p>
+                
+                <!-- Code Mockup of FDEE -->
+                <div class="mockup-container" style="background: #1e1e1e; font-family: monospace; font-size: 0.6em; margin-top: 20px;">
+                    <pre style="margin:0; box-shadow:none;"><code style="color: #d4d4d4;">
+<span style="color: #569cd6;">pub struct</span> <span style="color: #4ec9b0;">FdeeJournalLine</span> {
+    <span style="color: #569cd6;">pub</span> id: <span style="color: #4ec9b0;">String</span>,
+    <span style="color: #569cd6;">pub</span> account_id: <span style="color: #4ec9b0;">String</span>,
+    <span style="color: #569cd6;">pub</span> amount_paise: <span style="color: #4ec9b0;">i64</span>,    <span style="color: #6a9955;">// Strictly integer math</span>
+    <span style="color: #569cd6;">pub</span> is_credit: <span style="color: #4ec9b0;">bool</span>,
+    <span style="color: #569cd6;">pub</span> transaction_type: <span style="color: #4ec9b0;">String</span>, <span style="color: #6a9955;">// "invoice", "payment", "bill"</span>
+}
+
+<span style="color: #6a9955;">// Invariant Validation</span>
+<span style="color: #569cd6;">if</span> total_debits != total_credits {
+    <span style="color: #c586c0;">return</span> <span style="color: #4ec9b0;">Err</span>(<span style="color: #ce9178;">"Ledger imbalance detected. Transaction rejected."</span>);
+}
+                    </code></pre>
+                </div>
+                <ul style="font-size: 0.7em; color: #94A3B8; text-align: left; margin-top: 20px;">
+                    <li>Every invoice, payment, and expense posts balanced journal entries automatically.</li>
+                    <li>Trial Balance, Balance Sheet, and P&L are derived in real-time.</li>
+                </ul>
+            </section>
+
+            <!-- Slide 5: Dashboard Mockups -->
+            <section data-auto-animate>
+                <h2 style="font-size: 1.8em;">Real-Time <span class="accent">Command Centers</span></h2>
+                <div class="mockup-container" style="background: #0F172A;">
+                    <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 20px;">
+                        <span style="color: #fff; font-size: 1.2em; font-weight: 600;">Accounting Home</span>
+                        <span style="color: #94A3B8;">FY 2024-2025</span>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px;">
+                        <div class="metric-card">
+                            <span class="metric-label">Operating Profit</span>
+                            <span class="metric-value emerald">₹4,25,000</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-label">Net GST Liability</span>
+                            <span class="metric-value" style="color: #F59E0B;">₹42,500</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-label">Accounts Payable (AP)</span>
+                            <span class="metric-value" style="color: #F87171;">₹1,15,000</span>
+                        </div>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <h4 style="color: #fff; font-size: 1.1em; margin-bottom: 10px;">Ledger Health Alerts</h4>
+                        <div style="background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3); padding: 12px; border-radius: 8px; color: #10B981; display: flex; align-items: center; gap: 10px;">
+                            <span>✓</span>
+                            <span>All ledger balances are within thresholds. Zero negative cash balances.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 6: Audit Trail -->
+            <section data-auto-animate>
+                <h2 style="font-size: 1.8em; text-align: left;">Click-to-Reveal <span class="accent">Audit Trails</span></h2>
+                <p style="text-align: left; font-size: 0.8em; color: #94A3B8;">A number on a dashboard is useless without proof. InvoIQ builds trust through absolute transparency.</p>
+                
+                <div class="mockup-container" style="margin-top: 30px;">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div class="metric-card" style="cursor: pointer; border-color: #8B5CF6;">
+                            <span class="metric-label">Accounts Receivable</span>
+                            <span class="metric-value">₹2,80,000</span>
+                            <span style="color: #8B5CF6; font-size: 0.8em; margin-top: 5px;">👆 Click to view</span>
+                        </div>
+                        <div style="flex: 1; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid #334155;">
+                            <table style="width: 100%; color: #F8FAFC; text-align: left; font-size: 0.9em; margin: 0;">
+                                <thead>
+                                    <tr style="border-bottom: 1px solid #334155;">
+                                        <th style="padding-bottom: 8px; color: #94A3B8;">Journal Ref</th>
+                                        <th style="padding-bottom: 8px; color: #94A3B8;">Entity</th>
+                                        <th style="padding-bottom: 8px; text-align: right; color: #94A3B8;">Amount</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="padding: 8px 0; border: none;">INV-2024-001</td>
+                                        <td style="padding: 8px 0; border: none;">Acme Corp</td>
+                                        <td style="padding: 8px 0; text-align: right; color: #10B981; border: none;">+₹1,50,000</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 8px 0; border: none;">INV-2024-002</td>
+                                        <td style="padding: 8px 0; border: none;">TechFlow Ltd</td>
+                                        <td style="padding: 8px 0; text-align: right; color: #10B981; border: none;">+₹1,30,000</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 7: Automation & Compliance -->
+            <section data-auto-animate>
+                <h2 style="font-size: 1.8em;">Built for <span class="emerald">Growth</span></h2>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 40px; text-align: left;">
+                    <div style="background: rgba(255,255,255,0.02); padding: 25px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.05);">
+                        <h4 style="color: #fff; font-size: 1.2em; display: flex; align-items: center; gap: 10px;">
+                            <span style="color: #25D366;">💬</span> Meta WhatsApp API
+                        </h4>
+                        <p style="font-size: 0.8em; color: #94A3B8; margin-top: 15px;">Integrate directly with Meta to automatically dispatch payment reminders from the Reminder Queue. Cut AR days outstanding by 40%.</p>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.02); padding: 25px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.05);">
+                        <h4 style="color: #fff; font-size: 1.2em; display: flex; align-items: center; gap: 10px;">
+                            <span style="color: #818CF8;">🇮🇳</span> GST & HSN Ready
+                        </h4>
+                        <p style="font-size: 0.8em; color: #94A3B8; margin-top: 15px;">Smart parsing of IGST vs CGST/SGST based on place of supply. Generates the exact data needed for your CA's GST portal filings.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 8: CapEx vs OpEx -->
+            <section data-auto-animate>
+                <h2 style="font-size: 1.8em; text-align: left;">The <span class="accent">Ownership</span> Model</h2>
+                <p style="text-align: left; font-size: 0.8em; color: #94A3B8;">Why rent software forever when you can own an asset? InvoIQ flips the SaaS model.</p>
+                
+                <table class="comparison-table" style="width: 100%; margin-top: 30px; font-size: 0.8em; text-align: left; border-collapse: collapse;">
+                    <thead>
+                        <tr>
+                            <th style="padding: 15px;">Feature</th>
+                            <th style="padding: 15px;">Cloud SaaS (Zoho, QBO)</th>
+                            <th class="highlight-col" style="padding: 15px; color: #fff;">InvoIQ Pro</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 15px;">Initial Cost</td>
+                            <td style="padding: 15px;">₹0</td>
+                            <td class="highlight-col" style="padding: 15px;">₹15,000 – ₹30,000 (One-Time CapEx)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 15px;">Annual Drain</td>
+                            <td style="padding: 15px; color: #F87171;">₹10,000+ (Increases yearly)</td>
+                            <td class="highlight-col" style="padding: 15px; color: #10B981;">₹1,500 – ₹3,000 (Optional Maint.)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 15px;">Data Location</td>
+                            <td style="padding: 15px;">Public Cloud Servers</td>
+                            <td class="highlight-col" style="padding: 15px;">Local Encrypted Drive (Your PC)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 15px;">Offline Mode</td>
+                            <td style="padding: 15px;">No Internet = No Work</td>
+                            <td class="highlight-col" style="padding: 15px;">100% Native Uptime</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Slide 9: Security Moat -->
+            <section data-auto-animate>
+                <h2 style="font-size: 1.8em;">Unbreakable <span class="emerald">Security</span></h2>
+                <div class="mockup-container" style="display: flex; gap: 40px; align-items: center; justify-content: center; text-align: center;">
+                    <div>
+                        <div style="font-size: 3em; margin-bottom: 10px;">🔑</div>
+                        <h4 style="color: #fff; font-size: 1.2em;">AES-256</h4>
+                        <p style="color: #94A3B8; font-size: 0.9em; margin-top: 5px;">Military-grade local DB encryption</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 3em; margin-bottom: 10px;">💻</div>
+                        <h4 style="color: #fff; font-size: 1.2em;">RSA-2048</h4>
+                        <p style="color: #94A3B8; font-size: 0.9em; margin-top: 5px;">Hardware-bound license keys</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 3em; margin-bottom: 10px;">🌐</div>
+                        <h4 style="color: #fff; font-size: 1.2em;">Zero Exposure</h4>
+                        <p style="color: #94A3B8; font-size: 0.9em; margin-top: 5px;">Data never touches open internet</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 10: Call To Action -->
+            <section data-auto-animate>
+                <h1 style="font-size: 3em;">Stop Renting.<br/><span class="accent">Start Owning.</span></h1>
+                <p style="color: #94A3B8; font-size: 1.2em; margin-top: 30px;">Deploy InvoIQ Pro in your business today.</p>
+                <div style="margin-top: 50px;">
+                    <a href="#" style="background: linear-gradient(135deg, #6366f1, #8b5cf6); color: #fff; padding: 15px 40px; border-radius: 50px; font-weight: 600; text-decoration: none; font-size: 0.8em; display: inline-block;">Schedule Installation (₹15k)</a>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            transition: 'fade', // professional fade transitions
+            controls: true,
+            progress: true,
+            center: true,
+            margin: 0.1,
+            width: 1024,
+            height: 768
+        });
+    </script>
+</body>
+</html>
